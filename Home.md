@@ -16,4 +16,4 @@ Welcome to the BobTheBuilder wiki!
 ### Button Styles
 | style name | preview |
 | ----------- | ----------- |
-| SFRoundedButtonStyle | ![SFRoundedButtonStyle](https://user-images.githubusercontent.com/21968377/191609318-91267fef-d5bf-4598-9bb4-6f913fcb29b7.png) |
+| SFRoundedButtonStyle | ![SFRoundedButtonStyle](https://user-images.githubusercontent.com/21968377/191852157-439e0da8-5c32-4456-9941-593cd40c85c5.png) |
