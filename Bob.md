@@ -9,6 +9,7 @@ Welcome to the BobTheBuilder wiki!
 ### Colors
 | color name | preview |
 | ----------- | ----------- |
+| bob | ![bob](https://user-images.githubusercontent.com/21968377/192386491-78e2095d-3d47-478d-8ad6-2f8891f63d77.png) |
 | nativeGray | ![nativeGray](https://user-images.githubusercontent.com/21968377/191608366-4d139a23-9e17-4d3a-b1d9-b6e7a187105b.png) |
 | purple | ![purple](https://user-images.githubusercontent.com/21968377/191609600-7c3ee6d4-1d2d-44ff-912f-d5c1b9219b29.png) |
 | pink | ![pink](https://user-images.githubusercontent.com/21968377/191609617-9dddb14b-3b37-40a3-be6e-72b43c2eff69.png) |
@@ -17,3 +18,5 @@ Welcome to the BobTheBuilder wiki!
 | style name | preview |
 | ----------- | ----------- |
 | SFRoundedButtonStyle | ![SFRoundedButtonStyle](https://user-images.githubusercontent.com/21968377/191852157-439e0da8-5c32-4456-9941-593cd40c85c5.png) |
+| MaterialSFButtonStyle | ![MaterialSFButtonStyle](https://user-images.githubusercontent.com/21968377/192386370-26f8570e-7408-46d5-807c-a0124bf741c7.png) |
+| MaterialSFNoBorderButtonStyle | ![MaterialSFNoBorderButtonStyle](https://user-images.githubusercontent.com/21968377/192386393-3255cef3-8bab-42a6-a319-fc4fb5d134ca.png) |
