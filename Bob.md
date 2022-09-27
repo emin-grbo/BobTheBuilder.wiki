@@ -20,6 +20,7 @@ Welcome to the BobTheBuilder wiki!
 | SFRoundedButtonStyle | ![SFRoundedButtonStyle](https://user-images.githubusercontent.com/21968377/191852157-439e0da8-5c32-4456-9941-593cd40c85c5.png) |
 | MaterialSFButtonStyle | ![MaterialSFButtonStyle](https://user-images.githubusercontent.com/21968377/192386370-26f8570e-7408-46d5-807c-a0124bf741c7.png) |
 | MaterialSFNoBorderButtonStyle | ![MaterialSFNoBorderButtonStyle](https://user-images.githubusercontent.com/21968377/192386393-3255cef3-8bab-42a6-a319-fc4fb5d134ca.png) |
+| MaterialSFBorderedButtonStyle | ![MaterialSFBorderedButtonStyle](https://user-images.githubusercontent.com/21968377/192614912-fc9b779d-db2f-4f4d-a2c9-9dd1b3cc6b34.png) |
 
 ### Views
 | view name | preview |
