@@ -6,6 +6,9 @@ Welcome to the BobTheBuilder wiki!
 | ----------- | ----------- |
 | HEX Color converter | ```.foregroundColor(Color(hex:"#E70F75"))``` |
 | a11y aware animation modifier | ```.animationWithReducedMotion(_ animation: Animation?, value: Equatable)``` |
+| a11y aware withAnimation wrapper | ```withReduceMotionAnimation(_ animation: Animation?, _ body: ())``` |
+
+withReduceMotionAnimation
 
 ### Colors
 | color name | preview |
