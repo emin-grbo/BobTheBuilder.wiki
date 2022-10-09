@@ -30,3 +30,9 @@ withReduceMotionAnimation
 | view name | preview |
 | ----------- | ----------- |
 | MaterialSFNoBorderView | ![MaterialSFNoBorderView](https://user-images.githubusercontent.com/21968377/192504692-1615562c-ce2c-402d-bf33-f3133e5638ce.png) |
+
+### Modifiers
+| modifier name | preview |
+| ----------- | ----------- |
+| MaterialText | ![MaterialText](https://user-images.githubusercontent.com/21968377/194776173-42d8a591-8a8c-4b0a-8a91-1f5823cdc308.png)
+ |
