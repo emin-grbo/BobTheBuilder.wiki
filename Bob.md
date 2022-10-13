@@ -1,5 +1,12 @@
 Welcome to the BobTheBuilder wiki!
 
+### Dates
+
+| helper | usage | returns |
+| ----------- | ----------- | ----------- |
+| formattedToString | ```let string = Date().formattedToString()``` | ```22/05/20 00:00```
+| formattedMonthDay | ```let string = Date().formattedMonthDay()``` | ```May 20```
+
 ### Extensions
 
 | helper | usage |
