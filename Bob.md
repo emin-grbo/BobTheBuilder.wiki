@@ -28,7 +28,8 @@ withReduceMotionAnimation
 ### Button Styles
 | style name | preview |
 | ----------- | ----------- |
-| SFRoundedButtonStyle | ![SFRoundedButtonStyle](https://user-images.githubusercontent.com/21968377/191852157-439e0da8-5c32-4456-9941-593cd40c85c5.png) |
+| SemiRoundedButtonStyle | ![SemiRoundedButtonStyle](https://github.com/emin-grbo/BobTheBuilder/assets/21968377/f5b4844a-40e3-4949-b18a-a79e1d13d126.png) |
+| SFCapsuleButtonStyle | ![SFCapsuleButtonStyle](https://user-images.githubusercontent.com/21968377/191852157-439e0da8-5c32-4456-9941-593cd40c85c5.png) |
 | MaterialSFButtonStyle | ![MaterialSFButtonStyle](https://user-images.githubusercontent.com/21968377/192386370-26f8570e-7408-46d5-807c-a0124bf741c7.png) |
 | MaterialSFNoBorderButtonStyle | ![MaterialSFNoBorderButtonStyle](https://user-images.githubusercontent.com/21968377/192386393-3255cef3-8bab-42a6-a319-fc4fb5d134ca.png) |
 | MaterialSFBorderedButtonStyle | ![MaterialSFBorderedButtonStyle](https://user-images.githubusercontent.com/21968377/192614912-fc9b779d-db2f-4f4d-a2c9-9dd1b3cc6b34.png) |
@@ -41,5 +42,5 @@ withReduceMotionAnimation
 ### Modifiers
 | modifier name | preview |
 | ----------- | ----------- |
-| MaterialText | ![MaterialText](https://user-images.githubusercontent.com/21968377/194776173-42d8a591-8a8c-4b0a-8a91-1f5823cdc308.png)
- |
+| MaterialText | ![MaterialText](https://user-images.githubusercontent.com/21968377/194776173-42d8a591-8a8c-4b0a-8a91-1f5823cdc308.png)|
+| .style(withStroke: _, fill: _) | ![style](https://github.com/emin-grbo/BobTheBuilder/assets/21968377/ba42abf8-ad3f-4847-b0c3-a823f829f7a3.png)
