@@ -33,6 +33,8 @@ withReduceMotionAnimation
 | MaterialSFButtonStyle | ![MaterialSFButtonStyle](https://user-images.githubusercontent.com/21968377/192386370-26f8570e-7408-46d5-807c-a0124bf741c7.png) |
 | MaterialSFNoBorderButtonStyle | ![MaterialSFNoBorderButtonStyle](https://user-images.githubusercontent.com/21968377/192386393-3255cef3-8bab-42a6-a319-fc4fb5d134ca.png) |
 | MaterialSFBorderedButtonStyle | ![MaterialSFBorderedButtonStyle](https://user-images.githubusercontent.com/21968377/192614912-fc9b779d-db2f-4f4d-a2c9-9dd1b3cc6b34.png) |
+| NativeLikeButtonStyle | ![NativeLikeButtonStyle](https://github.com/user-attachments/assets/5cecab7c-5f26-42b0-91ff-17b58bdcc100) |
+
 
 ### Views
 | view name | preview |
